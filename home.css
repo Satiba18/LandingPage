@@ -1,0 +1,118 @@
+/* global resetting */
+*{
+    scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bolder;
+}
+
+body{
+    background-color:grey;
+}
+
+/* navbar styling */
+.navbar{
+    background-image: linear-gradient(to right, grey,white,grey);
+    border: 2px solid black;
+    top:0px;
+    height:100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color:white;
+    position: sticky;
+    box-shadow: 0 0px 10px rgba(0,0,0,0.315);
+    transition: 0.3s;
+}
+
+.menublock a{
+    color: black;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+a:hover{
+    border-bottom: 2px solid white;
+    padding:0px 0px 5px 0px;
+}
+
+.logoblock, .menublock{
+    width: 33.33%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.logoblock img{
+    height: 120px;
+}
+
+/* video section */
+
+.videosection{
+    height: 100vh;
+}
+
+video{
+    min-width: 100%;
+    min-height:100%;
+}
+
+/* photo section */
+
+#photosection {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-image: linear-gradient(
+        to bottom,
+        grey 0%,
+        white 30%,
+        white 70%,
+        grey 100%
+    );
+    padding: 20px;
+}
+
+#photosection img{
+    height: 100%;
+    border-radius: 10px;
+    /* box-shadow: 0 2px 8px rgba(0,0,0,0.4); */
+}
+
+.left,.right{
+    width: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    text-align: center;
+    height:600px;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+    padding: 20px;
+    transition: all 0.6s;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.left:hover{
+    height: 650px;
+    width:650px;
+}
+
+/* footer section */
+
+footer img{
+    height: 80px;
+}
+
+footer{
+    height: 100px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} 
